@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DVA Group</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #ece9f5; background: #0b0a18;
+    display: flex; flex-direction: column;
+    -webkit-text-size-adjust: 100%;
+  }
+  .stars {
+    position: fixed; inset: 0; z-index: 0; overflow: hidden;
+    background:
+      radial-gradient(1200px 700px at 50% -10%, rgba(124,77,255,0.28), transparent 60%),
+      linear-gradient(180deg, #17123a 0%, #0b0a18 60%);
+  }
+  .wrap { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; padding: 88px 24px 64px; flex: 1; width: 100%; }
+  .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 48px; }
+  .logo {
+    width: 46px; height: 46px; border-radius: 13px;
+    background: linear-gradient(135deg, #7c4dff, #e0a63c);
+    display: flex; align-items: center; justify-content: center; font-size: 24px; color: #fff;
+  }
+  .brand b { font-size: 1.15rem; letter-spacing: 0.02em; }
+  h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; margin: 0 0 16px; text-wrap: balance; letter-spacing: -0.02em; }
+  .lead { color: #b9b4cc; font-size: 1.12rem; line-height: 1.6; max-width: 60ch; margin: 0 0 44px; }
+  h2 { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.14em; color: #8f8aa6; margin: 0 0 16px; }
+  .card {
+    display: flex; align-items: center; gap: 18px;
+    padding: 20px; border-radius: 18px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(150,120,210,0.28);
+    text-decoration: none; color: inherit;
+    transition: border-color .2s, background .2s, transform .2s;
+  }
+  .card:hover { border-color: rgba(183,155,255,0.7); background: rgba(255,255,255,0.07); transform: translateY(-2px); }
+  .card img, .card .ic {
+    width: 60px; height: 60px; border-radius: 15px; flex: none;
+    background: linear-gradient(135deg, #241a44, #120f26);
+    display: flex; align-items: center; justify-content: center; font-size: 30px;
+  }
+  .card .t { font-size: 1.15rem; font-weight: 650; margin-bottom: 3px; }
+  .card .s { color: #9c97b3; font-size: 0.95rem; }
+  .links { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  .links a { color: #b79bff; font-size: 0.92rem; text-decoration: none; }
+  .links a:hover { text-decoration: underline; }
+  footer { position: relative; z-index: 1; padding: 24px; text-align: center; color: #6f6b83; font-size: 0.85rem; }
+  @media (prefers-color-scheme: light) {
+    body { color: #1c1b22; background: #faf9fb; }
+    .stars { background: radial-gradient(1200px 700px at 50% -10%, rgba(124,77,255,0.14), transparent 60%), linear-gradient(180deg,#f2eefb,#faf9fb 60%); }
+    .lead { color: #4b4858; } .card { background: #fff; border-color: #e6e0f2; }
+    .card .s { color: #6b6875; } h2 { color: #8a86a0; } footer { color: #8a86a0; }
+  }
+</style>
+</head>
+<body>
+<div class="stars"></div>
+<div class="wrap">
+  <div class="brand"><div class="logo">✦</div><b>DVA Group</b></div>
+
+  <h1>We build thoughtful mobile apps.</h1>
+  <p class="lead">DVA Group designs and develops delightful, privacy-respecting apps for iOS and Android.</p>
+
+  <h2>Our apps</h2>
+  <a class="card" href="astrora/">
+    <div class="ic">✦</div>
+    <div>
+      <div class="t">Astrora</div>
+      <div class="s">Astrology • Tarot • Horoscope</div>
+    </div>
+  </a>
+  <div class="links">
+    <a href="astrora/privacy.html">Astrora — Privacy Policy</a>
+    <a href="astrora/terms.html">Astrora — Terms of Use</a>
+    <a href="astrora/">Astrora — Support</a>
+  </div>
+</div>
+<footer>&copy; 2026 DVA Group. All rights reserved.</footer>
+</body>
+</html>
