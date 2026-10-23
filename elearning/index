@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách bảo mật – E-learning Diva</title>
+<meta name="description" content="Chính sách bảo mật của ứng dụng E-learning Diva – Công ty Cổ phần DIVA GROUP">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1f2328;
+    --muted: #59636e;
+    --accent: #0071e3;
+    --border: #d8dee4;
+    --soft: #f6f8fa;
+    --mark: #fff3bf;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117;
+      --text: #e6edf3;
+      --muted: #9198a1;
+      --accent: #4493f8;
+      --border: #30363d;
+      --soft: #161b22;
+      --mark: #5a4a00;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  main {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px 16px 64px;
+  }
+  h1 { font-size: 1.75rem; line-height: 1.3; margin: 0 0 8px; }
+  h2 {
+    font-size: 1.3rem;
+    margin: 40px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--border);
+  }
+  h3 { font-size: 1.05rem; margin: 24px 0 8px; }
+  p, li { overflow-wrap: anywhere; }
+  ul, ol { padding-left: 1.4em; }
+  li { margin: 4px 0; }
+  li > ul { margin: 4px 0; }
+  a { color: var(--accent); }
+  .effective { color: var(--muted); margin: 0 0 24px; }
+  .note {
+    background: var(--soft);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 16px;
+  }
+  .table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0; }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: var(--soft); }
+  /* Chỗ cần điền thông tin – xoá class sau khi đã điền */
+  .fill { background: var(--mark); padding: 0 4px; border-radius: 4px; }
+  footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Chính sách bảo mật – Ứng dụng E-learning Diva</h1>
+<p class="effective"><strong>Ngày hiệu lực:</strong> <span class="fill">[ngày phát hành, ví dụ 01/11/2026]</span></p>
+
+<p>Chính sách này giải thích cách <strong>Công ty Cổ phần DIVA GROUP</strong> (DIVA GROUP JOINT STOCK COMPANY, sau đây gọi là "chúng tôi") thu thập, sử dụng, lưu trữ và bảo vệ dữ liệu cá nhân khi bạn sử dụng ứng dụng <strong>E-learning Diva</strong> trên Android và iOS (sau đây gọi là "Ứng dụng").</p>
+<p class="note">Khi tạo tài khoản hoặc sử dụng Ứng dụng, bạn xác nhận đã đọc và đồng ý với Chính sách này.</p>
+
+<h2 id="thu-thap">1. Dữ liệu chúng tôi thu thập</h2>
+
+<h3>1.1. Dữ liệu bạn cung cấp</h3>
+<ul>
+  <li><strong>Thông tin tài khoản:</strong> họ tên, địa chỉ email, số điện thoại, mật khẩu, giới tính, ngày sinh.</li>
+  <li><strong>Thông tin hồ sơ (nếu bạn cập nhật):</strong> ảnh đại diện, ảnh bìa, địa chỉ, phần giới thiệu, danh mục khoá học yêu thích.</li>
+  <li><strong>Thông tin công việc (dành cho nhân viên):</strong> mã nhân viên, nhóm, chi nhánh, vai trò. Thông tin này do đơn vị quản lý cung cấp.</li>
+  <li><strong>Nội dung bạn tạo:</strong> bình luận trong bài học, đánh giá khoá học, câu hỏi và góp ý gửi tới bộ phận hỗ trợ, bài làm và câu trả lời trong bài thi.</li>
+</ul>
+
+<h3>1.2. Dữ liệu phát sinh khi bạn học</h3>
+<ul>
+  <li>Khoá học đã đăng ký, khoá học yêu thích.</li>
+  <li>Tiến độ học, thời gian học, tài liệu đã xem.</li>
+  <li>Kết quả bài thi, chứng chỉ hoàn thành khoá học.</li>
+  <li>Chỉ số KPI học tập và bảng xếp hạng trong nhóm (dành cho nhân viên).</li>
+</ul>
+
+<h3>1.3. Dữ liệu thiết bị và kỹ thuật</h3>
+<ul>
+  <li><strong>Mã thiết bị:</strong> một mã ngẫu nhiên do Ứng dụng tạo cho mỗi lần cài đặt (Android) hoặc mã định danh nhà cung cấp do iOS cấp (identifierForVendor). Mã này chỉ dùng để quản lý thông báo trên thiết bị của bạn, không dùng để theo dõi bạn trên các ứng dụng khác.</li>
+  <li><strong>Mã nhận thông báo (FCM token)</strong> do Firebase Cloud Messaging cấp.</li>
+  <li><strong>Thông tin thiết bị:</strong> dòng máy, nền tảng (Android/iOS), phiên bản Ứng dụng.</li>
+  <li><strong>Lịch sử đăng nhập:</strong> thời điểm đăng nhập, địa chỉ IP và thiết bị đăng nhập.</li>
+  <li><strong>Báo cáo sự cố:</strong> khi Ứng dụng gặp lỗi, Firebase Crashlytics ghi lại thông tin kỹ thuật về lỗi (loại thiết bị, phiên bản hệ điều hành, trạng thái Ứng dụng tại thời điểm lỗi). Báo cáo sự cố không chứa mật khẩu hay nội dung học tập của bạn.</li>
+</ul>
+
+<h3>1.4. Quyền truy cập trên thiết bị</h3>
+<p>Ứng dụng chỉ xin các quyền sau, và chỉ khi bạn dùng đến tính năng tương ứng:</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Quyền</th><th>Mục đích</th></tr></thead>
+  <tbody>
+    <tr><td>Máy ảnh</td><td>Chụp ảnh đại diện khi bạn chọn "Chụp ảnh"</td></tr>
+    <tr><td>Thư viện ảnh</td><td>Chọn ảnh đại diện từ thư viện</td></tr>
+    <tr><td>Thông báo</td><td>Gửi thông báo về khoá học, tin tức, nhắc nhở học tập</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Bạn có thể từ chối hoặc tắt các quyền này trong phần Cài đặt của thiết bị. Ứng dụng vẫn hoạt động, chỉ không dùng được tính năng tương ứng.</p>
+
+<h3>1.5. Dữ liệu chúng tôi <em>không</em> thu thập</h3>
+<ul>
+  <li>Không thu thập vị trí GPS.</li>
+  <li>Không theo dõi bạn trên các ứng dụng hay website khác.</li>
+  <li>Không thu thập danh bạ, tin nhắn, hay dữ liệu sức khoẻ.</li>
+  <li>Ứng dụng không hiển thị quảng cáo và không dùng mã quảng cáo (Advertising ID).</li>
+</ul>
+
+<h2 id="muc-dich">2. Mục đích sử dụng dữ liệu</h2>
+<p>Chúng tôi sử dụng dữ liệu để:</p>
+<ol>
+  <li>Tạo và quản lý tài khoản, xác minh email bằng mã OTP, khôi phục mật khẩu.</li>
+  <li>Cung cấp khoá học, ghi nhận tiến độ, chấm điểm bài thi và cấp chứng chỉ.</li>
+  <li>Tính KPI học tập và bảng xếp hạng cho nhân viên theo yêu cầu đào tạo nội bộ.</li>
+  <li>Gửi thông báo về khoá học mới, tin tức, nhắc nhở học tập.</li>
+  <li>Hỗ trợ bạn khi bạn gửi câu hỏi hoặc góp ý.</li>
+  <li>Bảo vệ tài khoản: phát hiện đăng nhập bất thường, giới hạn số lần đăng nhập sai, bảo vệ phiên đăng nhập.</li>
+  <li>Khắc phục lỗi và cải thiện độ ổn định của Ứng dụng.</li>
+  <li>Tuân thủ nghĩa vụ theo quy định của pháp luật.</li>
+</ol>
+<p>Chúng tôi <strong>không bán</strong> dữ liệu cá nhân của bạn và không sử dụng dữ liệu cho mục đích quảng cáo.</p>
+
+<h2 id="chia-se">3. Chia sẻ dữ liệu</h2>
+<p>Chúng tôi chỉ chia sẻ dữ liệu trong các trường hợp sau:</p>
+<ul>
+  <li><strong>Nhà cung cấp dịch vụ xử lý dữ liệu thay mặt chúng tôi:</strong>
+    <ul>
+      <li><strong>Google Firebase</strong> (Google LLC): gửi thông báo (Firebase Cloud Messaging), ghi nhận báo cáo sự cố (Firebase Crashlytics), lưu trữ ảnh và tệp tải lên (Firebase Storage).</li>
+      <li>Nhà cung cấp hạ tầng máy chủ nơi lưu trữ dữ liệu của Ứng dụng: <span class="fill">[tên nhà cung cấp máy chủ / trung tâm dữ liệu]</span>.</li>
+    </ul>
+  </li>
+  <li><strong>Nền tảng video:</strong> một số bài học phát video từ <strong>YouTube</strong> hoặc <strong>Dailymotion</strong>. Khi bạn xem các video này, nền tảng đó có thể thu thập dữ liệu theo chính sách riêng của họ.</li>
+  <li><strong>Trong nội bộ tổ chức (dành cho nhân viên):</strong> kết quả học tập, KPI và bảng xếp hạng có thể được hiển thị cho quản lý và các thành viên trong cùng nhóm phục vụ công tác đào tạo. Email và số điện thoại của bạn <strong>không</strong> hiển thị cho các học viên khác.</li>
+  <li><strong>Theo yêu cầu của cơ quan nhà nước có thẩm quyền</strong> theo quy định của pháp luật.</li>
+</ul>
+
+<h2 id="bao-mat">4. Lưu trữ và bảo mật dữ liệu</h2>
+<ul>
+  <li>Mọi kết nối giữa Ứng dụng và máy chủ đều được mã hoá (HTTPS).</li>
+  <li>Mật khẩu được lưu dưới dạng băm (bcrypt). Chúng tôi không lưu và không xem được mật khẩu gốc của bạn.</li>
+  <li>Ứng dụng <strong>không lưu mật khẩu</strong> trên thiết bị. Khoá phiên đăng nhập dài hạn được lưu trong vùng lưu trữ bảo mật của hệ điều hành (Keychain trên iOS, Keystore trên Android) và được thay mới định kỳ.</li>
+  <li>Dữ liệu đăng nhập của Ứng dụng không được sao lưu lên đám mây hay chuyển sang thiết bị khác.</li>
+  <li>Trên Android, Ứng dụng chặn chụp và quay màn hình khi bạn xem video bài học.</li>
+</ul>
+<p><strong>Thời gian lưu trữ:</strong></p>
+<ul>
+  <li>Dữ liệu tài khoản và dữ liệu học tập: lưu trong thời gian tài khoản còn hoạt động.</li>
+  <li>Lịch sử đăng nhập: <span class="fill">[số]</span> tháng.</li>
+  <li>Báo cáo sự cố: lưu theo chính sách của Firebase Crashlytics (tối đa 90 ngày).</li>
+  <li>Khi bạn xoá tài khoản, dữ liệu được xoá hoặc ẩn danh trong vòng <span class="fill">[số]</span> ngày, trừ phần dữ liệu pháp luật yêu cầu lưu giữ lâu hơn.</li>
+</ul>
+
+<h2 id="quyen">5. Quyền của bạn</h2>
+<p>Theo quy định của pháp luật Việt Nam về bảo vệ dữ liệu cá nhân, bạn có quyền:</p>
+<ul>
+  <li>Được biết về việc xử lý dữ liệu cá nhân của mình.</li>
+  <li>Xem và chỉnh sửa thông tin hồ sơ ngay trong Ứng dụng (mục <strong>Tài khoản → Thông tin cá nhân</strong>).</li>
+  <li>Rút lại sự đồng ý; yêu cầu hạn chế xử lý hoặc phản đối việc xử lý dữ liệu.</li>
+  <li>Yêu cầu cung cấp bản sao dữ liệu cá nhân.</li>
+  <li><strong>Xoá tài khoản và dữ liệu:</strong>
+    <ul>
+      <li>Ngay trong Ứng dụng: <strong>Tài khoản → Xoá tài khoản</strong>, sau đó xác nhận.</li>
+      <li>Hoặc gửi yêu cầu qua email ở <a href="#lien-he">mục 8</a>.</li>
+    </ul>
+  </li>
+  <li>Khiếu nại về việc xử lý dữ liệu cá nhân.</li>
+</ul>
+<p>Bạn có thể tắt nhận thông báo bất kỳ lúc nào trong phần Cài đặt của thiết bị.</p>
+
+<h2 id="tre-em">6. Trẻ em</h2>
+<p>Ứng dụng phục vụ đào tạo nhân viên và học viên trưởng thành, không hướng tới trẻ em dưới <span class="fill">[16]</span> tuổi. Nếu phát hiện đã thu thập dữ liệu của trẻ em mà chưa có sự đồng ý của cha mẹ hoặc người giám hộ, chúng tôi sẽ xoá dữ liệu đó.</p>
+
+<h2 id="thay-doi">7. Thay đổi Chính sách</h2>
+<p>Chúng tôi có thể cập nhật Chính sách này khi Ứng dụng có thay đổi hoặc khi quy định pháp luật thay đổi. Phiên bản mới được đăng tại trang này, kèm ngày hiệu lực ở đầu trang. Với thay đổi quan trọng, chúng tôi sẽ thông báo trong Ứng dụng.</p>
+
+<h2 id="lien-he">8. Liên hệ</h2>
+<p><strong>Công ty Cổ phần DIVA GROUP</strong></p>
+<ul>
+  <li>Địa chỉ: <span class="fill">[địa chỉ trụ sở]</span></li>
+  <li>Email: <span class="fill">[email tiếp nhận yêu cầu về dữ liệu cá nhân]</span></li>
+  <li>Hotline: <a href="tel:19002222">1900 2222</a></li>
+</ul>
+
+<footer>© Công ty Cổ phần DIVA GROUP – Ứng dụng E-learning Diva</footer>
+
+</main>
+</body>
+</html>
