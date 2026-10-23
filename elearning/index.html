@@ -13,7 +13,6 @@
     --accent: #0071e3;
     --border: #d8dee4;
     --soft: #f6f8fa;
-    --mark: #fff3bf;
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -23,7 +22,6 @@
       --accent: #4493f8;
       --border: #30363d;
       --soft: #161b22;
-      --mark: #5a4a00;
     }
   }
   * { box-sizing: border-box; }
@@ -69,8 +67,6 @@
     vertical-align: top;
   }
   th { background: var(--soft); }
-  /* Chỗ cần điền thông tin – xoá class sau khi đã điền */
-  .fill { background: var(--mark); padding: 0 4px; border-radius: 4px; }
   footer {
     margin-top: 48px;
     padding-top: 16px;
@@ -84,7 +80,7 @@
 <main>
 
 <h1>Chính sách bảo mật – Ứng dụng E-learning Diva</h1>
-<p class="effective"><strong>Ngày hiệu lực:</strong> <span class="fill">[ngày phát hành, ví dụ 01/11/2026]</span></p>
+<p class="effective"><strong>Ngày hiệu lực:</strong> 23/10/2026</p>
 
 <p>Chính sách này giải thích cách <strong>Công ty Cổ phần DIVA GROUP</strong> (DIVA GROUP JOINT STOCK COMPANY, sau đây gọi là "chúng tôi") thu thập, sử dụng, lưu trữ và bảo vệ dữ liệu cá nhân khi bạn sử dụng ứng dụng <strong>E-learning Diva</strong> trên Android và iOS (sau đây gọi là "Ứng dụng").</p>
 <p class="note">Khi tạo tài khoản hoặc sử dụng Ứng dụng, bạn xác nhận đã đọc và đồng ý với Chính sách này.</p>
@@ -158,7 +154,6 @@
   <li><strong>Nhà cung cấp dịch vụ xử lý dữ liệu thay mặt chúng tôi:</strong>
     <ul>
       <li><strong>Google Firebase</strong> (Google LLC): gửi thông báo (Firebase Cloud Messaging), ghi nhận báo cáo sự cố (Firebase Crashlytics), lưu trữ ảnh và tệp tải lên (Firebase Storage).</li>
-      <li>Nhà cung cấp hạ tầng máy chủ nơi lưu trữ dữ liệu của Ứng dụng: <span class="fill">[tên nhà cung cấp máy chủ / trung tâm dữ liệu]</span>.</li>
     </ul>
   </li>
   <li><strong>Nền tảng video:</strong> một số bài học phát video từ <strong>YouTube</strong> hoặc <strong>Dailymotion</strong>. Khi bạn xem các video này, nền tảng đó có thể thu thập dữ liệu theo chính sách riêng của họ.</li>
@@ -168,6 +163,7 @@
 
 <h2 id="bao-mat">4. Lưu trữ và bảo mật dữ liệu</h2>
 <ul>
+  <li>Dữ liệu của Ứng dụng được lưu trữ trên hệ thống máy chủ do Công ty Cổ phần DIVA GROUP quản lý.</li>
   <li>Mọi kết nối giữa Ứng dụng và máy chủ đều được mã hoá (HTTPS).</li>
   <li>Mật khẩu được lưu dưới dạng băm (bcrypt). Chúng tôi không lưu và không xem được mật khẩu gốc của bạn.</li>
   <li>Ứng dụng <strong>không lưu mật khẩu</strong> trên thiết bị. Khoá phiên đăng nhập dài hạn được lưu trong vùng lưu trữ bảo mật của hệ điều hành (Keychain trên iOS, Keystore trên Android) và được thay mới định kỳ.</li>
@@ -177,9 +173,8 @@
 <p><strong>Thời gian lưu trữ:</strong></p>
 <ul>
   <li>Dữ liệu tài khoản và dữ liệu học tập: lưu trong thời gian tài khoản còn hoạt động.</li>
-  <li>Lịch sử đăng nhập: <span class="fill">[số]</span> tháng.</li>
   <li>Báo cáo sự cố: lưu theo chính sách của Firebase Crashlytics (tối đa 90 ngày).</li>
-  <li>Khi bạn xoá tài khoản, dữ liệu được xoá hoặc ẩn danh trong vòng <span class="fill">[số]</span> ngày, trừ phần dữ liệu pháp luật yêu cầu lưu giữ lâu hơn.</li>
+  <li>Khi bạn xoá tài khoản, dữ liệu được xoá hoặc ẩn danh, trừ phần dữ liệu pháp luật yêu cầu lưu giữ.</li>
 </ul>
 
 <h2 id="quyen">5. Quyền của bạn</h2>
@@ -200,7 +195,7 @@
 <p>Bạn có thể tắt nhận thông báo bất kỳ lúc nào trong phần Cài đặt của thiết bị.</p>
 
 <h2 id="tre-em">6. Trẻ em</h2>
-<p>Ứng dụng phục vụ đào tạo nhân viên và học viên trưởng thành, không hướng tới trẻ em dưới <span class="fill">[16]</span> tuổi. Nếu phát hiện đã thu thập dữ liệu của trẻ em mà chưa có sự đồng ý của cha mẹ hoặc người giám hộ, chúng tôi sẽ xoá dữ liệu đó.</p>
+<p>Ứng dụng phục vụ đào tạo nhân viên và học viên trưởng thành, không hướng tới trẻ em. Nếu phát hiện đã thu thập dữ liệu của trẻ em mà chưa có sự đồng ý của cha mẹ hoặc người giám hộ, chúng tôi sẽ xoá dữ liệu đó.</p>
 
 <h2 id="thay-doi">7. Thay đổi Chính sách</h2>
 <p>Chúng tôi có thể cập nhật Chính sách này khi Ứng dụng có thay đổi hoặc khi quy định pháp luật thay đổi. Phiên bản mới được đăng tại trang này, kèm ngày hiệu lực ở đầu trang. Với thay đổi quan trọng, chúng tôi sẽ thông báo trong Ứng dụng.</p>
@@ -208,8 +203,8 @@
 <h2 id="lien-he">8. Liên hệ</h2>
 <p><strong>Công ty Cổ phần DIVA GROUP</strong></p>
 <ul>
-  <li>Địa chỉ: <span class="fill">[địa chỉ trụ sở]</span></li>
-  <li>Email: <span class="fill">[email tiếp nhận yêu cầu về dữ liệu cá nhân]</span></li>
+  <li>Địa chỉ: 145 Phú Lợi, Thủ Dầu Một, Bình Dương</li>
+  <li>Email: <a href="mailto:it@vienthammydiva.vn">it@vienthammydiva.vn</a></li>
   <li>Hotline: <a href="tel:19002222">1900 2222</a></li>
 </ul>
 
